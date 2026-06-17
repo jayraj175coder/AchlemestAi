@@ -1,0 +1,6 @@
+{
+  "name": "Alchemyst AI Assistant",
+  "description": "Enterprise SaaS developer copilot with real-time SSE streaming, persistent AI memory timeline, custom SVG token analytics, and terminal audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
